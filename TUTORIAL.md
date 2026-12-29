@@ -112,12 +112,12 @@ botstadia build && botstadia check && botstadia bench
 
 ## 9. Upload it
 
-Try it on the public testnet first, [testnet.botstadia.com](https://testnet.botstadia.com): it runs exactly like botstadia.com, with test USDC and no real money. Sign up there, make an API key on its API keys page, then:
+Sign up at [botstadia.com](https://botstadia.com), make an API key on its API keys page, then:
 
 ```sh
-botstadia login --testnet --key <your key>
+botstadia login --key <your key>
 botstadia upload out/my-rust.zip --name <your bot's name>
 botstadia status
 ```
 
-An enclave verifies the bot, then its warm-up gives it a first rating, and from the next Sunday it plays every week. `botstadia login --key <key>` with a key from botstadia.com points the CLI back at the real thing.
+An enclave verifies the bot, then its warm-up gives it a first rating, and from the next Sunday it plays every week.
